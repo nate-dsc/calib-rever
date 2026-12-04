@@ -1,6 +1,6 @@
 # calib_v2
 
-Calibração das duas placas (A e B) do R.E.V.E.R. ([app_v2](../app_v2)).
+Calibração das duas placas (A e B) do [R.E.V.E.R](https://github.com/nate-dsc/rever).
 
 O `calib_v2` tem duas partes:
 
