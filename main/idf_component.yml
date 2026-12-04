@@ -1,0 +1,6 @@
+## IDF Component Manager Manifest File
+dependencies:
+  idf:
+    version: '>=5.4'
+  rjrp44/vl53l5cx: '4.0.1'
+  espressif/esp32-camera: '2.1.7'

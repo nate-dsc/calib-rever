@@ -1,0 +1,7 @@
+pyserial>=3.5
+numpy>=1.25.0
+matplotlib>=3.8.0
+pillow>=10.0
+opencv-python>=4.8
+pytest>=7.0
+scipy>=1.10

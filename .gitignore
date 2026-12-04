@@ -1,0 +1,47 @@
+# Lista do que entra no repositório: tudo é ignorado e só os arquivos necessários do firmware de calibração e do
+# app de calibração são liberados. Para versionar um arquivo novo, acrescente uma linha "!caminho" abaixo.
+/*
+
+# --- Raiz ---
+!/.gitignore
+!/README.md
+!/CMakeLists.txt
+!/partitions.csv
+!/sdkconfig.defaults
+!/dependencies.lock
+!/build.ps1
+!/build_exe.ps1
+
+# --- Firmware ---
+!/main/
+
+# --- App de calibração ---
+!/tools/
+/tools/*
+!/tools/calib_app.py
+!/tools/calib_app_charuco.py
+!/tools/calib_app_rig.py
+!/tools/calib_protocol.py
+!/tools/calib_geometry.py
+!/tools/calib_charuco.py
+!/tools/calib_extrinsic.py
+!/tools/calib_rig.py
+!/tools/requirements.txt
+# Testes (calib_sim.py gera as cenas sintéticas que eles usam)
+!/tools/calib_sim.py
+!/tools/test_calib_board_config.py
+!/tools/test_calib_board_source.py
+!/tools/test_calib_charuco.py
+!/tools/test_calib_extrinsic.py
+!/tools/test_calib_geometry.py
+!/tools/test_calib_protocol.py
+!/tools/test_calib_rig.py
+
+# --- Lixo dentro das pastas liberadas ---
+*.bak
+*.tmp
+*.orig
+*~
+__pycache__/
+*.py[cod]
+.pytest_cache/
